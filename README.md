@@ -1,9 +1,8 @@
 <h1 align="center">Hi 👋, I'm Chaithanya Reddy</h1>
-
 <h3 align="center">Aspiring Data Scientist | Machine Learning | Deep Learning | MLOps</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Aspiring+Data+Scientist;Machine+Learning+Enthusiast;Deep+Learning+Explorer;MLOps+Learner;Building+End-to-End+ML+Projects" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Aspiring+Data+Scientist;Machine+Learning+Enthusiast;Deep+Learning+Explorer;MLOps+Learner;Building+End-to-End+ML+Projects" alt="Typing SVG"/>
 </p>
 
 ---
@@ -35,14 +34,12 @@
 ## 💻 Technical Skills
 
 ### Programming Languages
-
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
 
 ### Data Analysis & Visualization
-
 <p>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
@@ -52,7 +49,6 @@
 </p>
 
 ### Machine Learning
-
 <p>
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
   <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge"/>
@@ -61,7 +57,6 @@
 </p>
 
 ### Deep Learning
-
 <p>
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
   <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
@@ -69,7 +64,6 @@
 </p>
 
 ### MLOps & Deployment
-
 <p>
   <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white"/>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
@@ -77,7 +71,6 @@
 </p>
 
 ### Tools
-
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
@@ -184,7 +177,6 @@
 ---
 
 <h3 align="center">✨ Learning, Building, and Growing Every Day! ✨</h3>
-
 <h4 align="center">⭐ Thanks for visiting my GitHub profile!</h4>
 
 <p align="center">
